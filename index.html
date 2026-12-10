@@ -4,11 +4,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Bluewaters | Laundry &amp; Dry Cleaning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
-    <p>bluewaters</p>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary navigation">
+            <a href="index.html" class="navbar__logo">
+                <img src="assets/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                    class="navbar__logo-img">
+            </a>
+
+            <button type="button" class="navbar__toggle" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-menu">
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+            </button>
+
+            <div class="navbar__menu" id="primary-menu">
+                <ul class="navbar__links">
+                    <li class="navbar__item">
+                        <a href="index.html" class="navbar__link is-active" aria-current="page">Home</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="about.html" class="navbar__link">About Us</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="service.html" class="navbar__link">Services</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="#how-it-works" class="navbar__link">How It Works</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="contact.html" class="navbar__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="navbar__actions">
+                    <a href="booking.html" class="btn btn--primary navbar__cta">Book Pickup</a>
+                </div>
+            </div>
+        </nav>
+    </header>
 </body>
 
 </html>

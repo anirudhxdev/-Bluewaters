@@ -1,0 +1,376 @@
+/* ==========================================================================
+   Bluewaters — Global Tokens & Base Styles
+   ========================================================================== */
+
+:root {
+    --color-primary: #2798E8;
+    --color-primary-hover: #1C84CF;
+    --color-light-blue: #E8F2FC;
+    --color-navy: #30285B;
+    --color-white: #FFFFFF;
+    --color-bg-light: #F5F7FA;
+    --color-border: rgba(48, 40, 91, 0.08);
+
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    --shadow-header: 0 2px 14px rgba(48, 40, 91, 0.05);
+    --shadow-dropdown: 0 14px 28px rgba(48, 40, 91, 0.09);
+    --shadow-cta: 0 6px 16px rgba(39, 152, 232, 0.25);
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-pill: 9999px;
+
+    --transition-fast: 0.2s ease;
+    --transition-menu: 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-navy);
+    background-color: var(--color-bg-light);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+}
+
+ul,
+li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+/* ==========================================================================
+   Layout Utilities & Buttons
+   ========================================================================== */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 3vw, 2rem);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: var(--radius-pill);
+    transition: background-color var(--transition-fast),
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast),
+        transform 0.15s ease;
+}
+
+.btn--primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 0.7rem clamp(1.1rem, 1.8vw, 1.5rem);
+    font-size: clamp(0.875rem, 1.1vw, 0.9375rem);
+}
+
+.btn--primary:hover {
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+    box-shadow: var(--shadow-cta);
+    transform: translateY(-1px);
+}
+
+.btn--primary:active {
+    transform: translateY(0);
+}
+
+/* ==========================================================================
+   Site Header & Navbar (Mobile-First)
+   ========================================================================== */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-header);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 72px;
+}
+
+.navbar__logo {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    padding-block: 0.25rem;
+    border-radius: var(--radius-sm);
+    transition: opacity var(--transition-fast);
+}
+
+.navbar__logo:hover {
+    opacity: 0.88;
+}
+
+.navbar__logo-img {
+    display: block;
+    height: clamp(36px, 4.5vw, 46px);
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Hamburger Toggle Button */
+
+.navbar__toggle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.navbar__toggle:hover {
+    background-color: var(--color-light-blue);
+}
+
+.navbar__toggle-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: var(--color-navy);
+    border-radius: 2px;
+    transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.navbar__toggle[aria-expanded="true"] .navbar__toggle-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.navbar__toggle[aria-expanded="true"] .navbar__toggle-bar:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar__toggle[aria-expanded="true"] .navbar__toggle-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Collapsible Mobile Menu */
+
+.navbar__menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--color-white);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid rgba(48, 40, 91, 0.12);
+    box-shadow: var(--shadow-dropdown);
+    padding: 1rem clamp(1rem, 3vw, 2rem) 1.5rem;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    pointer-events: none;
+    transition: opacity var(--transition-menu),
+        transform var(--transition-menu),
+        visibility var(--transition-menu);
+}
+
+.navbar__menu.is-open {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.navbar__links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.navbar__link {
+    display: block;
+    padding: 0.75rem 0.875rem;
+    border-radius: var(--radius-md);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-navy);
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.navbar__link:hover,
+.navbar__link.is-active {
+    background-color: var(--color-light-blue);
+    color: var(--color-primary);
+}
+
+.navbar__actions {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.navbar__cta {
+    width: 100%;
+}
+
+/* ==========================================================================
+   Tablet Layout (>= 768px)
+   ========================================================================== */
+
+@media (min-width: 768px) {
+    .navbar {
+        min-height: 76px;
+        gap: clamp(0.75rem, 2vw, 1.5rem);
+    }
+
+    .navbar__toggle {
+        display: none;
+    }
+
+    .navbar__menu {
+        position: static;
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+        background-color: transparent;
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        align-items: center;
+        gap: clamp(0.75rem, 2vw, 1.5rem);
+    }
+
+    .navbar__links {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        margin-inline: auto;
+        gap: clamp(0.65rem, 1.6vw, 1.75rem);
+    }
+
+    .navbar__link {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        padding: 0.5rem 0.25rem;
+        border-radius: var(--radius-sm);
+        font-size: clamp(0.875rem, 1.15vw, 0.9375rem);
+        white-space: nowrap;
+    }
+
+    .navbar__link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        background-color: var(--color-primary);
+        border-radius: 2px;
+        transform: scaleX(0);
+        transform-origin: center;
+        transition: transform var(--transition-fast);
+    }
+
+    .navbar__link:hover,
+    .navbar__link.is-active {
+        background-color: transparent;
+        color: var(--color-primary);
+    }
+
+    .navbar__link:hover::after,
+    .navbar__link.is-active::after {
+        transform: scaleX(1);
+    }
+
+    .navbar__actions {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: 0;
+        flex-shrink: 0;
+    }
+
+    .navbar__cta {
+        width: auto;
+    }
+}
+
+/* ==========================================================================
+   Desktop Layout (>= 1024px)
+   ========================================================================== */
+
+@media (min-width: 1024px) {
+    .navbar {
+        min-height: 82px;
+        gap: 2rem;
+    }
+
+    .navbar__links {
+        gap: 2rem;
+    }
+}
+
+/* ==========================================================================
+   Reduced Motion Preference
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .btn,
+    .navbar__logo,
+    .navbar__toggle,
+    .navbar__toggle-bar,
+    .navbar__menu,
+    .navbar__link,
+    .navbar__link::after {
+        transition: none;
+    }
+}
