@@ -1,0 +1,7 @@
+- Brand name: bluewaters
+- Primary colour: #2563EB
+- Secondary colour: #0F172A
+- Background: #F8FAFC
+- Accent: #14B8A6
+- Heading font: Poppins
+- Body font: Inter
