@@ -1,11 +1,493 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>About Us | Bluewaters Laundry Academy</title>
+    <meta name="description"
+        content="Learn about Bluewaters Laundry Academy — practical shop-floor laundry and dry-cleaning training, SOPs, business clarity, and real-world garment care.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/images/bluewaters-favicon.png" type="image/png">
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
-    
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary navigation">
+            <a href="index.html" class="navbar__logo">
+                <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                    class="navbar__logo-img">
+            </a>
+
+            <button type="button" class="navbar__toggle" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-menu">
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+            </button>
+
+            <div class="navbar__menu" id="primary-menu">
+                <ul class="navbar__links">
+                    <li class="navbar__item">
+                        <a href="index.html" class="navbar__link">Home</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="about.html" class="navbar__link is-active" aria-current="page">About Us</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="service.html" class="navbar__link">Services</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="service.html" class="navbar__link">How It Works</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="contact.html" class="navbar__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="navbar__actions">
+                    <a href="booking.html" class="btn btn--primary navbar__cta">Book Pickup</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Section 1: About Hero -->
+        <section class="hero about-hero" aria-labelledby="about-hero-heading">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <p class="hero__eyebrow">About Bluewaters</p>
+                    <h1 id="about-hero-heading" class="hero__title about-hero__title">
+                        Building Better Laundry Businesses Through Practical Learning
+                    </h1>
+                    <p class="hero__description about-hero__lead">
+                        Bluewaters Laundry Academy is a professional laundry and dry-cleaning training initiative
+                        focused on real shop-floor operations, practical knowledge and business understanding.
+                    </p>
+                    <p class="about-hero__supporting">
+                        We believe successful laundry businesses are built through hands-on experience, structured
+                        processes and a strong understanding of garment care.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#about-story" class="btn btn--primary hero__btn">Explore Our Approach</a>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <img src="assets/images/about-hero.jpg"
+                        alt="Person holding a neat stack of freshly cleaned and folded knit garments" width="1152"
+                        height="864" class="hero__image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Introduction & Brand Story -->
+        <section id="about-story" class="about-story" aria-labelledby="about-intro-heading">
+            <div class="container about-story__grid">
+                <div class="about-story__content">
+                    <div class="about-story__block">
+                        <h2 id="about-intro-heading" class="about-story__heading">Introduction</h2>
+                        <p class="about-story__text">
+                            Bluewaters Laundry Academy is a professional laundry and dry-cleaning training initiative
+                            focused on real shop-floor operations rather than only classroom-based learning.
+                        </p>
+                        <p class="about-story__text">
+                            Our training approach is designed to help individuals understand operational clarity,
+                            practical confidence and control before making serious commitments to the laundry business.
+                        </p>
+                    </div>
+
+                    <div class="about-story__block">
+                        <h2 class="about-story__heading">Brand Story</h2>
+                        <p class="about-story__text">
+                            Bluewaters Academy was developed around the idea that learning a laundry business requires
+                            more than theoretical knowledge.
+                        </p>
+                        <p class="about-story__text">
+                            While traditional learning can explain processes, real laundry operations require practical
+                            judgment, discipline and responsibility.
+                        </p>
+                        <p class="about-story__text">
+                            Our approach connects learning with real-world laundry operations, helping learners
+                            understand garment handling, cleaning processes, business decisions and everyday challenges.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-story__media">
+                    <img src="assets/images/about-facility.jpg"
+                        alt="Commercial front-loading washers and dryers lined up inside a clean laundry facility"
+                        width="1152" height="768" loading="lazy" class="about-story__image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: What Makes Us Different? -->
+        <section id="about-different" class="about-different" aria-labelledby="about-different-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="about-different-heading" class="section-title">What Makes Us Different?</h2>
+                </header>
+
+                <div class="about-different__grid">
+                    <article class="diff-card">
+                        <div class="diff-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <div class="diff-card__body">
+                            <h3 class="diff-card__title">Unique Learn + Perform Model</h3>
+                            <p class="diff-card__description">
+                                Understand the process and learn how it works in practical situations.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <div class="diff-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 11l3 3L22 4"></path>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                        </div>
+                        <div class="diff-card__body">
+                            <h3 class="diff-card__title">Strong Focus on SOPs</h3>
+                            <p class="diff-card__description">
+                                Learn structured operating procedures and responsible garment handling.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <div class="diff-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                <circle cx="12" cy="13" r="4"></circle>
+                                <path d="M7 8h.01"></path>
+                            </svg>
+                        </div>
+                        <div class="diff-card__body">
+                            <h3 class="diff-card__title">Real Shop-Floor Execution</h3>
+                            <p class="diff-card__description">
+                                Focus on practical operations rather than demonstrations alone.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <div class="diff-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <div class="diff-card__body">
+                            <h3 class="diff-card__title">Individual Attention</h3>
+                            <p class="diff-card__description">
+                                Encourage focused learning and better understanding through smaller learning
+                                environments.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <div class="diff-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                <polyline points="17 6 23 6 23 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="diff-card__body">
+                            <h3 class="diff-card__title">Business Logic Coverage</h3>
+                            <p class="diff-card__description">
+                                Understand pricing, costing, operational expenses and business decisions.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="diff-card">
+                        <div class="diff-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M9.5 12.2l1.8 1.8 3.5-3.8"></path>
+                            </svg>
+                        </div>
+                        <div class="diff-card__body">
+                            <h3 class="diff-card__title">Real-World Scenarios</h3>
+                            <p class="diff-card__description">
+                                Explore common operational challenges involving garment handling, stains, customer
+                                expectations and laundry visits.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Our Vision & Mission -->
+        <section id="vision-mission" class="vision-mission" aria-label="Our Vision and Mission">
+            <div class="container">
+                <div class="vm-grid">
+                    <article class="vm-card vm-card--vision">
+                        <div class="vm-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h2 class="vm-card__title">Our Vision</h2>
+                        <p class="vm-card__text">
+                            To become a trusted laundry training platform that helps develop skilled operators and
+                            confident laundry business owners through practical, ethical and transparent learning.
+                        </p>
+                    </article>
+
+                    <article class="vm-card vm-card--mission">
+                        <div class="vm-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <circle cx="12" cy="12" r="5"></circle>
+                                <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"></circle>
+                            </svg>
+                        </div>
+                        <h2 class="vm-card__title">Our Mission</h2>
+                        <ul class="vm-card__list">
+                            <li class="vm-card__list-item">
+                                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="4 10.5 8 14.5 16 6.5"></polyline>
+                                </svg>
+                                <span>Replace trial-and-error with structured processes.</span>
+                            </li>
+                            <li class="vm-card__list-item">
+                                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="4 10.5 8 14.5 16 6.5"></polyline>
+                                </svg>
+                                <span>Improve garment handling and reduce avoidable operational mistakes.</span>
+                            </li>
+                            <li class="vm-card__list-item">
+                                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="4 10.5 8 14.5 16 6.5"></polyline>
+                                </svg>
+                                <span>Help learners understand operational control before making business
+                                    commitments.</span>
+                            </li>
+                            <li class="vm-card__list-item">
+                                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="4 10.5 8 14.5 16 6.5"></polyline>
+                                </svg>
+                                <span>Support informed decisions about independent laundry businesses and franchise
+                                    opportunities.</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: About the Founder -->
+        <section id="about-founder" class="about-founder" aria-labelledby="about-founder-heading">
+            <div class="container">
+                <article class="founder-card">
+                    <div class="founder-card__quote" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                            <path
+                                d="M9.5 11.2c0-2.6-1.5-4.8-4.2-5.7l-.8 1.9c1.6.6 2.5 1.8 2.6 3.3H4.5v6.8h5v-6.3zm10 0c0-2.6-1.5-4.8-4.2-5.7l-.8 1.9c1.6.6 2.5 1.8 2.6 3.3h-2.6v6.8h5v-6.3z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h2 id="about-founder-heading" class="founder-card__title">About the Founder</h2>
+                    <div class="founder-card__body">
+                        <p>
+                            The founder comes from a technology background and continues to work as an IT professional
+                            while building an understanding of the laundry industry.
+                        </p>
+                        <p>
+                            Entering the laundry industry as a beginner helped shape a strong belief in systems,
+                            discipline and accountability.
+                        </p>
+                        <p>
+                            Over time, this developed into a genuine interest in garment care, including understanding
+                            fabrics, cleaning processes, stain removal and improving finishing quality.
+                        </p>
+                        <p>
+                            Bluewaters Academy aims to make practical knowledge and operational understanding more
+                            accessible to people interested in the laundry business.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section 6: Bluewaters Laundry Services Connection (Compact ~20%) -->
+        <section id="academy-services" class="academy-services" aria-labelledby="academy-services-heading">
+            <div class="container">
+                <header class="section-header academy-services__header">
+                    <h2 id="academy-services-heading" class="section-title">
+                        Learning Connected to Real Laundry Operations
+                    </h2>
+                    <p class="section-subtitle">
+                        Alongside its academy focus, Bluewaters is connected to the world of professional laundry care.
+                        Understanding everyday service operations helps bring practical context to the training
+                        approach.
+                    </p>
+                </header>
+
+                <div class="compact-services__grid">
+                    <article class="compact-service-card">
+                        <h3 class="compact-service-card__title">Laundry by KG</h3>
+                        <p class="compact-service-card__description">Everyday garment cleaning and care.</p>
+                    </article>
+
+                    <article class="compact-service-card">
+                        <h3 class="compact-service-card__title">Professional Dry Cleaning</h3>
+                        <p class="compact-service-card__description">Care for garments that need specialized cleaning.
+                        </p>
+                    </article>
+
+                    <article class="compact-service-card">
+                        <h3 class="compact-service-card__title">Shoe Cleaning</h3>
+                        <p class="compact-service-card__description">Cleaning and care for different types of footwear.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="section-footer">
+                    <a href="service.html" class="btn btn--primary">Explore Our Services</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                            class="footer__logo-img">
+                    </a>
+                    <p class="footer__description">
+                        Making laundry care simple, convenient and reliable. We take care of your clothes so you can
+                        focus on what matters.
+                    </p>
+                    <div class="footer__social" aria-label="Social media links">
+                        <a href="https://www.instagram.com/laundrybluewaters/" class="footer__social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Instagram">
+                            <img src="assets/images/instagram-logo.jpg" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                        <a href="https://www.facebook.com/61587400894620/?locale=hi_IN" class="footer__social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Facebook">
+                            <img src="assets/images/facebook-logo.png" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                        <a href="#social-linkedin" class="footer__social-link"
+                            aria-label="LinkedIn (placeholder link)" title="Placeholder: Add LinkedIn URL">
+                            <img src="assets/images/linkedin-logo.png" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                        <a href="#social-twitter" class="footer__social-link"
+                            aria-label="Twitter (placeholder link)" title="Placeholder: Add Twitter URL">
+                            <img src="assets/images/twitter-logo.png" alt="" width="24" height="20"
+                                class="footer__social-img">
+                        </a>
+                        <a href="https://www.youtube.com/@BluewatersLaundryAcademy" class="footer__social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on YouTube">
+                            <img src="assets/images/youtube-logo.png" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__newsletter">
+                    <h2 class="footer__heading footer__newsletter-heading">Get the freshest news from us</h2>
+                    <form class="footer__newsletter-form" data-newsletter-form novalidate>
+                        <label for="newsletter-email" class="sr-only">Email address</label>
+                        <div class="footer__newsletter-controls">
+                            <input type="email" id="newsletter-email" name="email" class="footer__newsletter-input"
+                                placeholder="Your email address..." autocomplete="email"
+                                aria-describedby="newsletter-feedback" required>
+                            <button type="submit" class="btn btn--primary footer__newsletter-btn">Subscribe</button>
+                        </div>
+                        <p id="newsletter-feedback" class="footer__newsletter-feedback" role="status"
+                            aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer__grid">
+                <nav class="footer__column" aria-label="Quick links">
+                    <h2 class="footer__heading">Quick Links</h2>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Home</a></li>
+                        <li><a href="about.html" class="footer__link">About Us</a></li>
+                        <li><a href="service.html" class="footer__link">Services</a></li>
+                        <li><a href="contact.html" class="footer__link">Contact Us</a></li>
+                        <li><a href="booking.html" class="footer__link">Book Pickup</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__column" aria-label="Our services">
+                    <h2 class="footer__heading">Our Services</h2>
+                    <ul class="footer__list">
+                        <li><a href="service.html" class="footer__link">Laundry by KG</a></li>
+                        <li><a href="service.html" class="footer__link">Professional Dry Cleaning</a></li>
+                        <li><a href="service.html" class="footer__link">Shoe Cleaning</a></li>
+                        <li><a href="service.html" class="footer__link">Carpet Cleaning</a></li>
+                        <li><a href="service.html" class="footer__link">Bag Cleaning</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__column">
+                    <h2 class="footer__heading">Get in Touch</h2>
+                    <ul class="footer__contact-list">
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Phone:</span>
+                            <a href="tel:+917770089993" class="footer__link footer__contact-value">+91 77700 89993</a>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Email:</span>
+                            <a href="mailto:knoxbluewater@gmail.com"
+                                class="footer__link footer__contact-value">knoxbluewater@gmail.com</a>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Address:</span>
+                            <span class="footer__contact-value">Blue Waters Laundry, near VTP BelAir, Mahalunge, Pune,
+                                Maharashtra 411045</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Bluewaters. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
+
 </html>
