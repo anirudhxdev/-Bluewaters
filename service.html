@@ -1,11 +1,755 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Our Services | Bluewaters Laundry &amp; Dry Cleaning</title>
+    <meta name="description"
+        content="Explore Bluewaters laundry by KG, professional dry cleaning, shoe care, and household cleaning services designed around your schedule.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/images/bluewaters-favicon.png" type="image/png">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
-    
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary navigation">
+            <a href="index.html" class="navbar__logo">
+                <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                    class="navbar__logo-img">
+            </a>
+
+            <button type="button" class="navbar__toggle" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-menu">
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+            </button>
+
+            <div class="navbar__menu" id="primary-menu">
+                <ul class="navbar__links">
+                    <li class="navbar__item">
+                        <a href="index.html" class="navbar__link">Home</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="about.html" class="navbar__link">About Us</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="service.html" class="navbar__link is-active" aria-current="page">Services</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="service.html" class="navbar__link">How It Works</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="contact.html" class="navbar__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="navbar__actions">
+                    <a href="booking.html" class="btn btn--primary navbar__cta">Book Pickup</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero services-hero" aria-labelledby="services-hero-heading">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <p class="hero__eyebrow">Our Services</p>
+                    <h1 id="services-hero-heading" class="hero__title services-hero__title">
+                        Complete Laundry Care, All in One Place
+                    </h1>
+                    <p class="hero__description services-hero__lead">
+                        From everyday laundry to specialized garment and footwear care, Bluewaters offers convenient
+                        cleaning services designed around your needs.
+                    </p>
+                    <p class="services-hero__supporting">
+                        Explore our services and find the right care for your clothes, shoes and household essentials.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="booking.html" class="btn btn--primary hero__btn">Book a Pickup</a>
+                        <a href="#laundry-by-kg" class="btn btn--secondary hero__btn">Explore Services</a>
+                    </div>
+                </div>
+
+                <div class="hero__media services-hero__media">
+                    <img src="assets/images/full-wash.jpg"
+                        alt="Neatly folded white towels, light-blue linens, and everyday clothes on a clean countertop in a sunlit laundry workspace"
+                        width="1152" height="864" class="hero__image services-hero__image">
+                </div>
+            </div>
+        </section>
+
+        <section id="laundry-by-kg" class="laundry-kg laundry-kg--services" aria-labelledby="laundry-kg-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="laundry-kg-heading" class="section-title">Laundry by KG</h2>
+                    <p class="section-subtitle">
+                        Choose the laundry care that suits your everyday needs, with clear per-kilogram pricing.
+                    </p>
+                </header>
+
+                <div class="laundry-kg__grid">
+                    <article class="service-card pricing-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/about-facility.jpg"
+                                alt="Front-loading commercial washing machines cleaning everyday laundry" width="1152"
+                                height="768" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body pricing-card__body">
+                            <h3 class="service-card__title pricing-card__title">Eco Wash</h3>
+                            <dl class="pricing-card__rates">
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Fold</dt>
+                                    <dd class="pricing-card__value">&#8377;69/kg</dd>
+                                </div>
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Iron</dt>
+                                    <dd class="pricing-card__value">&#8377;99/kg</dd>
+                                </div>
+                            </dl>
+                            <div class="pricing-card__actions">
+                                <a href="booking.html" class="btn btn--primary pricing-card__btn">Book This Service</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card pricing-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/bio-wash.jpg"
+                                alt="Woven laundry basket filled with neatly folded everyday clothes" width="1152"
+                                height="864" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body pricing-card__body">
+                            <h3 class="service-card__title pricing-card__title">Solo Wash (Min 4 Kg)</h3>
+                            <dl class="pricing-card__rates">
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Fold</dt>
+                                    <dd class="pricing-card__value">&#8377;79/kg</dd>
+                                </div>
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Iron</dt>
+                                    <dd class="pricing-card__value">&#8377;109/kg</dd>
+                                </div>
+                            </dl>
+                            <div class="pricing-card__actions">
+                                <a href="booking.html" class="btn btn--primary pricing-card__btn">Book This Service</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card pricing-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/hero-laundry.jpg"
+                                alt="Neatly folded premium white and light-blue towels and shirts" width="1152"
+                                height="864" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body pricing-card__body">
+                            <h3 class="service-card__title pricing-card__title">Premium Wash</h3>
+                            <dl class="pricing-card__rates">
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Fold</dt>
+                                    <dd class="pricing-card__value">&#8377;129/kg</dd>
+                                </div>
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Iron</dt>
+                                    <dd class="pricing-card__value">&#8377;159/kg</dd>
+                                </div>
+                            </dl>
+                            <div class="pricing-card__actions">
+                                <a href="booking.html" class="btn btn--primary pricing-card__btn">Book This Service</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card pricing-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/premium-wash.jpg"
+                                alt="Crisp freshly pressed formal dress shirts hanging neatly on wooden hangers"
+                                width="1152" height="864" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body pricing-card__body">
+                            <h3 class="service-card__title pricing-card__title">VIP Solo Wash (Min 4 Kg)</h3>
+                            <dl class="pricing-card__rates">
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Fold</dt>
+                                    <dd class="pricing-card__value">&#8377;159/kg</dd>
+                                </div>
+                                <div class="pricing-card__row">
+                                    <dt class="pricing-card__label">Wash &amp; Iron</dt>
+                                    <dd class="pricing-card__value">&#8377;189/kg</dd>
+                                </div>
+                            </dl>
+                            <div class="pricing-card__actions">
+                                <a href="booking.html" class="btn btn--primary pricing-card__btn">Book This Service</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="dry-cleaning" class="dry-cleaning dry-cleaning--services" aria-labelledby="dry-cleaning-heading">
+            <div class="container">
+                <header class="section-header dry-cleaning__header">
+                    <h2 id="dry-cleaning-heading" class="section-title">Dry Cleaning</h2>
+                </header>
+
+                <div class="dry-cleaning-tabs" role="tablist" aria-label="Dry cleaning garment categories">
+                    <button type="button" class="dry-cleaning-tab is-active" id="tab-women" role="tab"
+                        aria-selected="true" aria-controls="panel-women" data-dry-tab="women">
+                        Women Clothes
+                    </button>
+                    <button type="button" class="dry-cleaning-tab" id="tab-men" role="tab" aria-selected="false"
+                        aria-controls="panel-men" data-dry-tab="men" tabindex="-1">
+                        Men Clothes
+                    </button>
+                </div>
+
+                <!-- Women Clothes Panel -->
+                <div id="panel-women" class="dry-cleaning-panel" role="tabpanel" aria-labelledby="tab-women">
+                    <div class="swiper dry-cleaning-carousel dry-cleaning-carousel--women">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/sarees.jpg"
+                                            alt="Neatly folded silk sarees with woven zari borders" width="1152"
+                                            height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Saree</h3>
+                                        <p class="garment-card__price">&#8377;199</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/kurta-pyjamas.jpg"
+                                            alt="Freshly pressed kurta and pyjama sets on wooden hangers" width="1152"
+                                            height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Kurta &amp; Pyjama Set</h3>
+                                        <p class="garment-card__price">&#8377;249</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/lehenga-gowns.jpg"
+                                            alt="Embroidered pastel lehenga outfits and occasion wear on padded hangers"
+                                            width="1152" height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Lehenga / Gown</h3>
+                                        <p class="garment-card__price">&#8377;299</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/womens-clothing.jpg"
+                                            alt="Freshly dry-cleaned women's gowns, dresses, and blouses on wooden hangers"
+                                            width="1152" height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Gown / Lehenga</h3>
+                                        <p class="garment-card__price">&#8377;299</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/sarees.jpg"
+                                            alt="Draped traditional silk saree paired with matching blouse fabric"
+                                            width="1152" height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Saree &amp; Blouse</h3>
+                                        <p class="garment-card__price">&#8377;249</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/safe-wash.jpg"
+                                            alt="Neatly folded pastel kurta, pyjama, and delicate dupatta sets"
+                                            width="1152" height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Kurta, Pyjama, Dupatta Set
+                                        </h3>
+                                        <p class="garment-card__price">&#8377;279</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div class="dry-cleaning__controls">
+                            <button type="button" class="dry-cleaning__nav dry-cleaning__nav--women-prev"
+                                aria-label="Previous women's dry cleaning garment">
+                                <span aria-hidden="true">&#8592;</span>
+                            </button>
+                            <div class="swiper-pagination dry-cleaning__pagination dry-cleaning__pagination--women">
+                            </div>
+                            <button type="button" class="dry-cleaning__nav dry-cleaning__nav--women-next"
+                                aria-label="Next women's dry cleaning garment">
+                                <span aria-hidden="true">&#8594;</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Men Clothes Panel -->
+                <div id="panel-men" class="dry-cleaning-panel" role="tabpanel" aria-labelledby="tab-men" hidden>
+                    <div class="swiper dry-cleaning-carousel dry-cleaning-carousel--men">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/premium-wash.jpg"
+                                            alt="Freshly pressed dress shirts hanging neatly on wooden hangers"
+                                            width="1152" height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Shirt / T-shirt</h3>
+                                        <p class="garment-card__price">&#8377;99</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/mens-trousers.jpg"
+                                            alt="Clean jeans, trousers, and pants hanging neatly on a rack" width="1152"
+                                            height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Pant / Jeans / Trouser</h3>
+                                        <p class="garment-card__price">&#8377;99</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/mens-waistcoat.jpg"
+                                            alt="Tailored maroon waistcoat hanging on a wooden hanger" width="1280"
+                                            height="1703" loading="lazy"
+                                            class="service-card__image garment-card__image--top">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Waistcoat</h3>
+                                        <p class="garment-card__price">&#8377;99</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/mens-blazer.jpg"
+                                            alt="Detailed tailored pinstripe suit jacket and lapel" width="1280"
+                                            height="853" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Jacket / Blazer</h3>
+                                        <p class="garment-card__price">&#8377;249</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/mens-sherwani.jpg"
+                                            alt="Embroidered traditional Bandhgala sherwani formal jacket" width="1250"
+                                            height="1665" loading="lazy"
+                                            class="service-card__image garment-card__image--top">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Sherwani / Jodhpuri</h3>
+                                        <p class="garment-card__price">&#8377;299</p>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <article class="service-card garment-card">
+                                    <div class="service-card__media garment-card__media">
+                                        <img src="assets/images/mens-clothing.jpg"
+                                            alt="Freshly pressed men's formal suit blazer, trousers, and shirts on wooden hangers"
+                                            width="1152" height="864" loading="lazy" class="service-card__image">
+                                    </div>
+                                    <div class="service-card__body garment-card__body">
+                                        <h3 class="service-card__title garment-card__title">Blazer 2/3 PC</h3>
+                                        <p class="garment-card__price">&#8377;329 - &#8377;399</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div class="dry-cleaning__controls">
+                            <button type="button" class="dry-cleaning__nav dry-cleaning__nav--men-prev"
+                                aria-label="Previous men's dry cleaning garment">
+                                <span aria-hidden="true">&#8592;</span>
+                            </button>
+                            <div class="swiper-pagination dry-cleaning__pagination dry-cleaning__pagination--men"></div>
+                            <button type="button" class="dry-cleaning__nav dry-cleaning__nav--men-next"
+                                aria-label="Next men's dry cleaning garment">
+                                <span aria-hidden="true">&#8594;</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shoe-cleaning" class="shoe-cleaning" aria-labelledby="shoe-cleaning-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="shoe-cleaning-heading" class="section-title">Shoe Cleaning</h2>
+                </header>
+
+                <div class="swiper shoe-cleaning-carousel">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/canvas-shoes.jpg"
+                                        alt="Clean casual white low-top canvas shoes" width="1152" height="864"
+                                        loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Canvas Shoes</h3>
+                                    <p class="garment-card__price">&#8377;249</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/sports-shoes.jpg"
+                                        alt="Freshly cleaned white and sky-blue athletic sports shoes" width="1152"
+                                        height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Sports Shoes</h3>
+                                    <p class="garment-card__price">&#8377;249</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/leather-shoes.jpg"
+                                        alt="Polished formal brown leather oxford shoes" width="1152" height="864"
+                                        loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Leather Shoes</h3>
+                                    <p class="garment-card__price">&#8377;349</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/sneakers.jpg"
+                                        alt="Clean modern white leather casual sneakers" width="1152" height="864"
+                                        loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Sneakers Shoes</h3>
+                                    <p class="garment-card__price">&#8377;499</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="shoe-cleaning__controls">
+                        <button type="button" class="shoe-cleaning__nav shoe-cleaning__nav--service-prev"
+                            aria-label="Previous shoe cleaning category">
+                            <span aria-hidden="true">&#8592;</span>
+                        </button>
+                        <div class="swiper-pagination shoe-cleaning__pagination shoe-cleaning__pagination--service"></div>
+                        <button type="button" class="shoe-cleaning__nav shoe-cleaning__nav--service-next"
+                            aria-label="Next shoe cleaning category">
+                            <span aria-hidden="true">&#8594;</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="other-services" class="other-services" aria-labelledby="other-services-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="other-services-heading" class="section-title">Others</h2>
+                </header>
+
+                <div class="swiper other-services-carousel">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/carpet-cleaning.jpg"
+                                        alt="Clean patterned area carpet in a bright modern living room" width="1152"
+                                        height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Carpet</h3>
+                                    <p class="garment-card__price">Starting from &#8377;49</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/bag-cleaning.jpg"
+                                        alt="Clean minimalist gray fabric backpack resting on a chair" width="1152"
+                                        height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Bags</h3>
+                                    <p class="garment-card__price">Starting from &#8377;99</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/helmet-cleaning.jpg"
+                                        alt="Clean protective motorcycle helmet with visor" width="1152" height="864"
+                                        loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Helmet</h3>
+                                    <p class="garment-card__price">Starting from &#8377;99</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/curtain-cleaning.jpg"
+                                        alt="Clean sheer household window curtains in bright daylight" width="1152"
+                                        height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Curtain</h3>
+                                    <p class="garment-card__price">Starting from &#8377;99</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/single-bedsheet.jpg"
+                                        alt="Clean crisp white single bedsheets neatly made on twin beds" width="1280"
+                                        height="850" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Single Bedsheet</h3>
+                                    <p class="garment-card__price">&#8377;129</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/double-bedsheet.jpg"
+                                        alt="Fresh crisp white double bedsheets on a bright modern bed" width="1152"
+                                        height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Double Bedsheet</h3>
+                                    <p class="garment-card__price">&#8377;199</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/blanket-single.jpg"
+                                        alt="Neatly folded cream and sky-blue single blanket on a wooden bench"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Blanket Single</h3>
+                                    <p class="garment-card__price">&#8377;349</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card garment-card">
+                                <div class="service-card__media garment-card__media">
+                                    <img src="assets/images/blanket-double.jpg"
+                                        alt="Neatly folded plush white and gray-blue double duvet blanket on a clean bed"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body garment-card__body">
+                                    <h3 class="service-card__title garment-card__title">Blanket Double</h3>
+                                    <p class="garment-card__price">&#8377;449</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="dry-cleaning__controls">
+                        <button type="button" class="dry-cleaning__nav other-services__nav--prev"
+                            aria-label="Previous household cleaning service">
+                            <span aria-hidden="true">&#8592;</span>
+                        </button>
+                        <div class="swiper-pagination dry-cleaning__pagination other-services__pagination"></div>
+                        <button type="button" class="dry-cleaning__nav other-services__nav--next"
+                            aria-label="Next household cleaning service">
+                            <span aria-hidden="true">&#8594;</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                            class="footer__logo-img">
+                    </a>
+                    <p class="footer__description">
+                        Making laundry care simple, convenient and reliable. We take care of your clothes so you can
+                        focus on what matters.
+                    </p>
+                    <div class="footer__social" aria-label="Social media links">
+                        <a href="https://www.instagram.com/laundrybluewaters/" class="footer__social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Instagram">
+                            <img src="assets/images/instagram-logo.jpg" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                        <a href="https://www.facebook.com/61587400894620/?locale=hi_IN" class="footer__social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Facebook">
+                            <img src="assets/images/facebook-logo.png" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                        <a href="#social-linkedin" class="footer__social-link"
+                            aria-label="LinkedIn (placeholder link)" title="Placeholder: Add LinkedIn URL">
+                            <img src="assets/images/linkedin-logo.png" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                        <a href="#social-twitter" class="footer__social-link"
+                            aria-label="Twitter (placeholder link)" title="Placeholder: Add Twitter URL">
+                            <img src="assets/images/twitter-logo.png" alt="" width="24" height="20"
+                                class="footer__social-img">
+                        </a>
+                        <a href="https://www.youtube.com/@BluewatersLaundryAcademy" class="footer__social-link"
+                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on YouTube">
+                            <img src="assets/images/youtube-logo.png" alt="" width="24" height="24"
+                                class="footer__social-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__newsletter">
+                    <h2 class="footer__heading footer__newsletter-heading">Get the freshest news from us</h2>
+                    <form class="footer__newsletter-form" data-newsletter-form novalidate>
+                        <label for="newsletter-email" class="sr-only">Email address</label>
+                        <div class="footer__newsletter-controls">
+                            <input type="email" id="newsletter-email" name="email" class="footer__newsletter-input"
+                                placeholder="Your email address..." autocomplete="email"
+                                aria-describedby="newsletter-feedback" required>
+                            <button type="submit" class="btn btn--primary footer__newsletter-btn">Subscribe</button>
+                        </div>
+                        <p id="newsletter-feedback" class="footer__newsletter-feedback" role="status"
+                            aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer__grid">
+                <nav class="footer__column" aria-label="Quick links">
+                    <h2 class="footer__heading">Quick Links</h2>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Home</a></li>
+                        <li><a href="about.html" class="footer__link">About Us</a></li>
+                        <li><a href="service.html" class="footer__link">Services</a></li>
+                        <li><a href="contact.html" class="footer__link">Contact Us</a></li>
+                        <li><a href="booking.html" class="footer__link">Book Pickup</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__column" aria-label="Our services">
+                    <h2 class="footer__heading">Our Services</h2>
+                    <ul class="footer__list">
+                        <li><a href="service.html" class="footer__link">Laundry by KG</a></li>
+                        <li><a href="service.html" class="footer__link">Professional Dry Cleaning</a></li>
+                        <li><a href="service.html" class="footer__link">Shoe Cleaning</a></li>
+                        <li><a href="service.html" class="footer__link">Carpet Cleaning</a></li>
+                        <li><a href="service.html" class="footer__link">Bag Cleaning</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__column">
+                    <h2 class="footer__heading">Get in Touch</h2>
+                    <ul class="footer__contact-list">
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Phone:</span>
+                            <a href="tel:+917770089993" class="footer__link footer__contact-value">+91 77700 89993</a>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Email:</span>
+                            <a href="mailto:knoxbluewater@gmail.com"
+                                class="footer__link footer__contact-value">knoxbluewater@gmail.com</a>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Address:</span>
+                            <span class="footer__contact-value">Blue Waters Laundry, near VTP BelAir, Mahalunge, Pune,
+                                Maharashtra 411045</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Bluewaters. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
+
 </html>

@@ -10,6 +10,8 @@
     --color-white: #FFFFFF;
     --color-bg-light: #F5F7FA;
     --color-body: #343A40;
+    --color-purple-muted: #63538A;
+    --color-purple-muted-hover: #524376;
     --color-border: rgba(48, 40, 91, 0.08);
 
     --font-heading: 'Playfair Display', Georgia, serif;
@@ -676,13 +678,19 @@ a {
 }
 
 .dry-cleaning__swiper,
-.shoe-cleaning__swiper {
+.shoe-cleaning__swiper,
+.dry-cleaning-carousel,
+.shoe-cleaning-carousel,
+.other-services-carousel {
     padding-top: 0.5rem;
     padding-bottom: 0.75rem;
 }
 
 .dry-cleaning__swiper .swiper-slide,
-.shoe-cleaning__swiper .swiper-slide {
+.shoe-cleaning__swiper .swiper-slide,
+.dry-cleaning-carousel .swiper-slide,
+.shoe-cleaning-carousel .swiper-slide,
+.other-services-carousel .swiper-slide {
     display: flex;
     height: auto;
 }
@@ -1541,21 +1549,28 @@ a {
    About Us Page — Bluewaters Laundry Academy
    ========================================================================== */
 
-.about-hero__title {
+.about-hero__title,
+.services-hero__title {
     font-size: clamp(1.95rem, 3.8vw, 3rem);
 }
 
-.about-hero__lead {
+.about-hero__lead,
+.services-hero__lead {
     margin-bottom: 1rem;
 }
 
-.about-hero__supporting {
+.about-hero__supporting,
+.services-hero__supporting {
     margin: 0 0 2rem;
     max-width: 52ch;
     font-family: var(--font-body);
     font-size: 0.96875rem;
     line-height: 1.7;
     color: var(--color-body);
+}
+
+.services-hero__image {
+    border: 6px solid var(--color-white);
 }
 
 /* Section 2: Introduction & Brand Story */
@@ -1912,6 +1927,157 @@ a {
 }
 
 /* ==========================================================================
+   Services Page — Laundry by KG Pricing Cards
+   ========================================================================== */
+
+.laundry-kg--services {
+    background-color: var(--color-bg-light);
+}
+
+.pricing-card__body {
+    padding: 1.25rem 1.25rem 1.4rem;
+}
+
+.pricing-card__title {
+    margin-bottom: 0.9rem;
+    font-size: 1.1875rem;
+}
+
+.pricing-card__rates {
+    margin: 0 0 1.25rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.pricing-card__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-block: 0.65rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.pricing-card__label {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-body);
+}
+
+.pricing-card__value {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-navy);
+    white-space: nowrap;
+}
+
+.pricing-card__actions {
+    margin-top: auto;
+    padding-top: 0.25rem;
+}
+
+.pricing-card__btn {
+    width: 100%;
+    padding: 0.78rem 1rem;
+    font-size: 0.875rem;
+}
+
+/* ==========================================================================
+   Services Page — Dry Cleaning Tabs & Garment Cards
+   ========================================================================== */
+
+.dry-cleaning--services {
+    background-color: var(--color-white);
+}
+
+.dry-cleaning__header {
+    margin-bottom: clamp(1.5rem, 3vw, 2rem);
+}
+
+.dry-cleaning-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.dry-cleaning-tab {
+    padding: 0.68rem 1.5rem;
+    border: 1.5px solid var(--color-purple-muted);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-bg-light);
+    color: var(--color-purple-muted);
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background-color var(--transition-fast),
+        border-color var(--transition-fast),
+        color var(--transition-fast),
+        box-shadow var(--transition-fast),
+        transform 0.15s ease;
+}
+
+.dry-cleaning-tab:hover {
+    background-color: rgba(99, 83, 138, 0.1);
+}
+
+.dry-cleaning-tab[aria-selected="true"],
+.dry-cleaning-tab.is-active {
+    background-color: var(--color-purple-muted);
+    border-color: var(--color-purple-muted);
+    color: var(--color-white);
+    box-shadow: 0 6px 16px rgba(99, 83, 138, 0.25);
+}
+
+.dry-cleaning-tab[aria-selected="true"]:hover,
+.dry-cleaning-tab.is-active:hover {
+    background-color: var(--color-purple-muted-hover);
+    border-color: var(--color-purple-muted-hover);
+}
+
+.dry-cleaning-panel[hidden] {
+    display: none;
+}
+
+.garment-card {
+    width: 100%;
+    background-color: var(--color-white);
+}
+
+.other-services .garment-card {
+    border-color: rgba(48, 40, 91, 0.12);
+}
+
+.garment-card__image--top {
+    object-position: center top;
+}
+
+.garment-card__body {
+    padding: 1.15rem 1.25rem 1.35rem;
+}
+
+.garment-card__title {
+    margin: 0 0 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.35;
+}
+
+.garment-card__price {
+    margin: auto 0 0;
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-primary);
+}
+
+/* ==========================================================================
    Reduced Motion Preference
    ========================================================================== */
 
@@ -1953,7 +2119,8 @@ a {
     .diff-card,
     .diff-card__icon,
     .vm-card,
-    .compact-service-card {
+    .compact-service-card,
+    .dry-cleaning-tab {
         transition: none;
     }
 

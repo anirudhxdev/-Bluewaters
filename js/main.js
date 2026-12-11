@@ -73,74 +73,174 @@
 })();
 
 /**
- * Bluewaters — Category Swiper Carousel Initializer
+ * Bluewaters — Category Swiper Carousels & Services Dry Cleaning Tabs
  */
 (() => {
-    if (typeof Swiper === "undefined") {
+    const swipers = {};
+
+    if (typeof Swiper !== "undefined") {
+        /**
+         * Initializes a responsive category Swiper instance when its container exists.
+         * @param {string} containerSelector
+         * @param {object} config
+         * @returns {Swiper|null}
+         */
+        function initCategorySwiper(containerSelector, config) {
+            const swiperEl = document.querySelector(containerSelector);
+
+            if (!swiperEl) {
+                return null;
+            }
+
+            return new Swiper(swiperEl, {
+                slidesPerView: config.mobileSlides,
+                spaceBetween: config.mobileSpace,
+                grabCursor: true,
+                watchOverflow: true,
+                observer: true,
+                observeParents: true,
+                loop: Boolean(config.loop),
+                keyboard: {
+                    enabled: true,
+                },
+                a11y: {
+                    enabled: true,
+                },
+                pagination: {
+                    el: config.paginationEl,
+                    clickable: true,
+                },
+                navigation: {
+                    prevEl: config.prevEl,
+                    nextEl: config.nextEl,
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 2,
+                        spaceBetween: 24,
+                    },
+                    1024: {
+                        slidesPerView: config.desktopSlides || 3,
+                        spaceBetween: config.desktopSpace || 28,
+                    },
+                },
+            });
+        }
+
+        initCategorySwiper(".dry-cleaning__swiper", {
+            mobileSlides: 1,
+            mobileSpace: 20,
+            loop: true,
+            paginationEl: ".dry-cleaning__pagination",
+            prevEl: ".dry-cleaning__nav--prev",
+            nextEl: ".dry-cleaning__nav--next",
+        });
+
+        initCategorySwiper(".shoe-cleaning__swiper", {
+            mobileSlides: 1.15,
+            mobileSpace: 16,
+            loop: false,
+            paginationEl: ".shoe-cleaning__pagination",
+            prevEl: ".shoe-cleaning__nav--prev",
+            nextEl: ".shoe-cleaning__nav--next",
+        });
+
+        swipers.women = initCategorySwiper(".dry-cleaning-carousel--women", {
+            mobileSlides: 1,
+            mobileSpace: 18,
+            desktopSlides: 4,
+            desktopSpace: 22,
+            loop: false,
+            paginationEl: ".dry-cleaning__pagination--women",
+            prevEl: ".dry-cleaning__nav--women-prev",
+            nextEl: ".dry-cleaning__nav--women-next",
+        });
+
+        swipers.men = initCategorySwiper(".dry-cleaning-carousel--men", {
+            mobileSlides: 1,
+            mobileSpace: 18,
+            desktopSlides: 4,
+            desktopSpace: 22,
+            loop: false,
+            paginationEl: ".dry-cleaning__pagination--men",
+            prevEl: ".dry-cleaning__nav--men-prev",
+            nextEl: ".dry-cleaning__nav--men-next",
+        });
+
+        initCategorySwiper(".shoe-cleaning-carousel", {
+            mobileSlides: 1,
+            mobileSpace: 18,
+            desktopSlides: 4,
+            desktopSpace: 22,
+            loop: false,
+            paginationEl: ".shoe-cleaning__pagination--service",
+            prevEl: ".shoe-cleaning__nav--service-prev",
+            nextEl: ".shoe-cleaning__nav--service-next",
+        });
+
+        initCategorySwiper(".other-services-carousel", {
+            mobileSlides: 1,
+            mobileSpace: 18,
+            desktopSlides: 4,
+            desktopSpace: 22,
+            loop: false,
+            paginationEl: ".other-services__pagination",
+            prevEl: ".other-services__nav--prev",
+            nextEl: ".other-services__nav--next",
+        });
+    }
+
+    const tabButtons = Array.from(document.querySelectorAll("[data-dry-tab]"));
+    const tabPanels = Array.from(document.querySelectorAll(".dry-cleaning-panel"));
+
+    if (!tabButtons.length || !tabPanels.length) {
         return;
     }
 
     /**
-     * Initializes a responsive category Swiper instance when its container exists.
-     * @param {string} containerSelector
-     * @param {object} config
+     * Activates a Dry Cleaning category tab and updates its Swiper instance.
+     * @param {HTMLButtonElement} activeButton
+     * @param {boolean} [moveFocus=false]
      */
-    function initCategorySwiper(containerSelector, config) {
-        const swiperEl = document.querySelector(containerSelector);
+    function activateDryTab(activeButton, moveFocus = false) {
+        const targetCategory = activeButton.dataset.dryTab;
+        const targetPanelId = activeButton.getAttribute("aria-controls");
 
-        if (!swiperEl) {
-            return;
+        tabButtons.forEach((button) => {
+            const isSelected = button === activeButton;
+            button.setAttribute("aria-selected", String(isSelected));
+            button.setAttribute("tabindex", isSelected ? "0" : "-1");
+            button.classList.toggle("is-active", isSelected);
+        });
+
+        tabPanels.forEach((panel) => {
+            panel.hidden = panel.id !== targetPanelId;
+        });
+
+        if (moveFocus) {
+            activeButton.focus();
         }
 
-        new Swiper(swiperEl, {
-            slidesPerView: config.mobileSlides,
-            spaceBetween: config.mobileSpace,
-            grabCursor: true,
-            watchOverflow: true,
-            loop: Boolean(config.loop),
-            keyboard: {
-                enabled: true,
-            },
-            a11y: {
-                enabled: true,
-            },
-            pagination: {
-                el: config.paginationEl,
-                clickable: true,
-            },
-            navigation: {
-                prevEl: config.prevEl,
-                nextEl: config.nextEl,
-            },
-            breakpoints: {
-                768: {
-                    slidesPerView: 2,
-                    spaceBetween: 24,
-                },
-                1024: {
-                    slidesPerView: 3,
-                    spaceBetween: 28,
-                },
-            },
-        });
+        const activeSwiper = swipers[targetCategory];
+        if (activeSwiper && typeof activeSwiper.update === "function") {
+            activeSwiper.update();
+        }
     }
 
-    initCategorySwiper(".dry-cleaning__swiper", {
-        mobileSlides: 1,
-        mobileSpace: 20,
-        loop: true,
-        paginationEl: ".dry-cleaning__pagination",
-        prevEl: ".dry-cleaning__nav--prev",
-        nextEl: ".dry-cleaning__nav--next",
-    });
+    tabButtons.forEach((button, index) => {
+        button.addEventListener("click", () => {
+            activateDryTab(button);
+        });
 
-    initCategorySwiper(".shoe-cleaning__swiper", {
-        mobileSlides: 1.15,
-        mobileSpace: 16,
-        loop: false,
-        paginationEl: ".shoe-cleaning__pagination",
-        prevEl: ".shoe-cleaning__nav--prev",
-        nextEl: ".shoe-cleaning__nav--next",
+        button.addEventListener("keydown", (event) => {
+            if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") {
+                return;
+            }
+            event.preventDefault();
+            const offset = event.key === "ArrowRight" ? 1 : -1;
+            const nextIndex = (index + offset + tabButtons.length) % tabButtons.length;
+            activateDryTab(tabButtons[nextIndex], true);
+        });
     });
 })();
 
