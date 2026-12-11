@@ -10,7 +10,9 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
     <script src="js/main.js" defer></script>
 </head>
 
@@ -18,7 +20,7 @@
     <header class="site-header">
         <nav class="navbar container" aria-label="Primary navigation">
             <a href="index.html" class="navbar__logo">
-                <img src="assets/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
                     class="navbar__logo-img">
             </a>
 
@@ -54,6 +56,309 @@
             </div>
         </nav>
     </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <p class="hero__eyebrow">Eco-Friendly Laundry Service</p>
+                    <h1 id="hero-heading" class="hero__title">Your clothes, our care, at your doorstep.</h1>
+                    <p class="hero__description">
+                        Experience convenient, reliable and professional laundry services. We take care of your
+                        clothes so you can focus on what matters.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="booking.html" class="btn btn--primary hero__btn">Schedule Your Pickup</a>
+                        <a href="service.html" class="btn btn--secondary hero__btn">Explore Services</a>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <img src="assets/images/hero-laundry.jpg"
+                        alt="Neatly folded crisp white and light-blue towels and freshly pressed dress shirts beside a woven laundry basket in a bright modern laundry room"
+                        width="1152" height="864" class="hero__image">
+                </div>
+            </div>
+        </section>
+
+        <section id="laundry-by-kg" class="laundry-kg" aria-labelledby="laundry-kg-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="laundry-kg-heading" class="section-title">Laundry by KG</h2>
+                    <p class="section-subtitle">
+                        Give your everyday clothes the care they deserve. Choose the laundry service that suits your
+                        needs.
+                    </p>
+                </header>
+
+                <div class="laundry-kg__grid">
+                    <article class="service-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/bio-wash.jpg"
+                                alt="Neatly folded cotton t-shirts and denim in a woven laundry basket for Bio Wash"
+                                width="1152" height="864" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body">
+                            <h3 class="service-card__title">Bio Wash</h3>
+                            <p class="service-card__description">
+                                A fresh and convenient wash for your everyday laundry.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/safe-wash.jpg"
+                                alt="Folded pastel knitwear and delicate linens in soft natural light for Safe Wash"
+                                width="1152" height="864" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body">
+                            <h3 class="service-card__title">Safe Wash</h3>
+                            <p class="service-card__description">
+                                Gentle laundry care designed to keep your clothes fresh.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/premium-wash.jpg"
+                                alt="Crisp freshly pressed dress shirts hanging on wooden hangers for Premium Wash"
+                                width="1152" height="864" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body">
+                            <h3 class="service-card__title">Premium Wash</h3>
+                            <p class="service-card__description">
+                                Extra attention and care for your favourite garments.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__media">
+                            <img src="assets/images/full-wash.jpg"
+                                alt="Freshly folded bath towels, bed linens, and everyday clothes for Full Wash"
+                                width="1152" height="864" loading="lazy" class="service-card__image">
+                        </div>
+                        <div class="service-card__body">
+                            <h3 class="service-card__title">Full Wash</h3>
+                            <p class="service-card__description">
+                                A complete laundry solution for your regular clothing.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-footer">
+                    <a href="service.html" class="btn btn--secondary">Explore All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="dry-cleaning" class="dry-cleaning" aria-labelledby="dry-cleaning-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="dry-cleaning-heading" class="section-title">Professional Dry Cleaning</h2>
+                    <p class="section-subtitle">
+                        Give your special garments the attention they deserve with our professional dry cleaning
+                        services.
+                    </p>
+                </header>
+
+                <div class="swiper dry-cleaning__swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--dry">
+                                <div class="service-card__media">
+                                    <img src="assets/images/sarees.jpg"
+                                        alt="Neatly folded and draped cream and royal blue silk sarees with woven borders"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Sarees</h3>
+                                    <p class="service-card__description">
+                                        Special care for your traditional and delicate sarees.
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--dry">
+                                <div class="service-card__media">
+                                    <img src="assets/images/kurta-pyjamas.jpg"
+                                        alt="Freshly pressed ivory, sky-blue, and beige kurtas and pyjamas on wooden hangers"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Kurta &amp; Pyjamas</h3>
+                                    <p class="service-card__description">
+                                        Careful cleaning for your traditional everyday and occasion wear.
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--dry">
+                                <div class="service-card__media">
+                                    <img src="assets/images/lehenga-gowns.jpg"
+                                        alt="Embroidered pastel lehenga outfits and evening gowns hanging on padded hangers"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Lehenga &amp; Gowns</h3>
+                                    <p class="service-card__description">
+                                        Thoughtful garment care for your special occasion outfits.
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--dry">
+                                <div class="service-card__media">
+                                    <img src="assets/images/womens-clothing.jpg"
+                                        alt="Freshly dry-cleaned silk blouses, tailored blazers, and dresses on wooden hangers"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Women's Clothing</h3>
+                                    <p class="service-card__description">
+                                        Professional care for a variety of women's garments.
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--dry">
+                                <div class="service-card__media">
+                                    <img src="assets/images/mens-clothing.jpg"
+                                        alt="Freshly pressed navy suit jacket, charcoal trousers, and dress shirts on wooden hangers"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Men's Clothing</h3>
+                                    <p class="service-card__description">
+                                        Keep your formal and everyday garments looking fresh.
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="dry-cleaning__controls">
+                        <button type="button" class="dry-cleaning__nav dry-cleaning__nav--prev"
+                            aria-label="Previous dry cleaning category">
+                            <span aria-hidden="true">&#8592;</span>
+                        </button>
+                        <div class="swiper-pagination dry-cleaning__pagination"></div>
+                        <button type="button" class="dry-cleaning__nav dry-cleaning__nav--next"
+                            aria-label="Next dry cleaning category">
+                            <span aria-hidden="true">&#8594;</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shoe-cleaning" class="shoe-cleaning" aria-labelledby="shoe-cleaning-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="shoe-cleaning-heading" class="section-title">Professional Shoe Cleaning</h2>
+                    <p class="section-subtitle">
+                        Give your favourite footwear the care it deserves. Our shoe cleaning services help keep your
+                        shoes looking fresh and presentable.
+                    </p>
+                </header>
+
+                <div class="swiper shoe-cleaning__swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--shoe">
+                                <div class="service-card__media">
+                                    <img src="assets/images/canvas-shoes.jpg"
+                                        alt="Clean white low-top canvas shoes on pavement" width="1152" height="864"
+                                        loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Canvas Shoes</h3>
+                                    <p class="service-card__description">
+                                        Cleaning care for your everyday canvas footwear.
+                                    </p>
+                                    <p class="service-card__price">&#8377;249</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--shoe">
+                                <div class="service-card__media">
+                                    <img src="assets/images/sports-shoes.jpg"
+                                        alt="Freshly cleaned white and sky-blue athletic sports shoes on a bright stone surface"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Sports Shoes</h3>
+                                    <p class="service-card__description">
+                                        Freshen up your sports shoes for everyday activities.
+                                    </p>
+                                    <p class="service-card__price">&#8377;249</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--shoe">
+                                <div class="service-card__media">
+                                    <img src="assets/images/leather-shoes.jpg"
+                                        alt="Clean cognac brown leather oxford shoes resting on a deep blue textile surface"
+                                        width="1152" height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Leather Shoes</h3>
+                                    <p class="service-card__description">
+                                        Careful cleaning for your leather footwear.
+                                    </p>
+                                    <p class="service-card__price">&#8377;349</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="service-card service-card--shoe">
+                                <div class="service-card__media">
+                                    <img src="assets/images/sneakers.jpg"
+                                        alt="Clean white leather sneakers resting on a warm wood surface" width="1152"
+                                        height="864" loading="lazy" class="service-card__image">
+                                </div>
+                                <div class="service-card__body">
+                                    <h3 class="service-card__title">Sneakers</h3>
+                                    <p class="service-card__description">
+                                        Keep your favourite sneakers looking their best.
+                                    </p>
+                                    <p class="service-card__price">&#8377;499</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="shoe-cleaning__controls">
+                        <button type="button" class="shoe-cleaning__nav shoe-cleaning__nav--prev"
+                            aria-label="Previous shoe cleaning category">
+                            <span aria-hidden="true">&#8592;</span>
+                        </button>
+                        <div class="swiper-pagination shoe-cleaning__pagination"></div>
+                        <button type="button" class="shoe-cleaning__nav shoe-cleaning__nav--next"
+                            aria-label="Next shoe cleaning category">
+                            <span aria-hidden="true">&#8594;</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
 
 </html>
