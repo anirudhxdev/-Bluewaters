@@ -224,6 +224,13 @@
         const activeSwiper = swipers[targetCategory];
         if (activeSwiper && typeof activeSwiper.update === "function") {
             activeSwiper.update();
+            if (activeSwiper.pagination && typeof activeSwiper.pagination.render === "function") {
+                activeSwiper.pagination.render();
+                activeSwiper.pagination.update();
+            }
+            if (activeSwiper.navigation && typeof activeSwiper.navigation.update === "function") {
+                activeSwiper.navigation.update();
+            }
         }
     }
 
