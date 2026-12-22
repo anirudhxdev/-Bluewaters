@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/style.css">
@@ -46,7 +46,7 @@
                         <a href="service.html" class="navbar__link is-active" aria-current="page">Services</a>
                     </li>
                     <li class="navbar__item">
-                        <a href="service.html" class="navbar__link">How It Works</a>
+                        <a href="index.html#how-it-works" class="navbar__link">How It Works</a>
                     </li>
                     <li class="navbar__item">
                         <a href="contact.html" class="navbar__link">Contact</a>
@@ -433,77 +433,54 @@
                     <h2 id="shoe-cleaning-heading" class="section-title">Shoe Cleaning</h2>
                 </header>
 
-                <div class="swiper shoe-cleaning-carousel">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <article class="service-card garment-card">
-                                <div class="service-card__media garment-card__media">
-                                    <img src="assets/images/canvas-shoes.jpg"
-                                        alt="Clean casual white low-top canvas shoes" width="1152" height="864"
-                                        loading="lazy" class="service-card__image">
-                                </div>
-                                <div class="service-card__body garment-card__body">
-                                    <h3 class="service-card__title garment-card__title">Canvas Shoes</h3>
-                                    <p class="garment-card__price">&#8377;249</p>
-                                </div>
-                            </article>
+                <div class="shoe-cleaning__grid">
+                    <article class="service-card garment-card">
+                        <div class="service-card__media garment-card__media">
+                            <img src="assets/images/canvas-shoes.png"
+                                alt="Clean black low-top canvas sneakers with white laces and rubber toe caps"
+                                width="264" height="264" loading="lazy" class="service-card__image">
                         </div>
+                        <div class="service-card__body garment-card__body">
+                            <h3 class="service-card__title garment-card__title">Canvas Shoes</h3>
+                            <p class="garment-card__price">&#8377;249</p>
+                        </div>
+                    </article>
 
-                        <div class="swiper-slide">
-                            <article class="service-card garment-card">
-                                <div class="service-card__media garment-card__media">
-                                    <img src="assets/images/sports-shoes.jpg"
-                                        alt="Freshly cleaned white and sky-blue athletic sports shoes" width="1152"
-                                        height="864" loading="lazy" class="service-card__image">
-                                </div>
-                                <div class="service-card__body garment-card__body">
-                                    <h3 class="service-card__title garment-card__title">Sports Shoes</h3>
-                                    <p class="garment-card__price">&#8377;249</p>
-                                </div>
-                            </article>
+                    <article class="service-card garment-card">
+                        <div class="service-card__media garment-card__media">
+                            <img src="assets/images/sports-shoes.jpg"
+                                alt="Freshly cleaned white and sky-blue athletic sports shoes" width="1152"
+                                height="864" loading="lazy" class="service-card__image">
                         </div>
+                        <div class="service-card__body garment-card__body">
+                            <h3 class="service-card__title garment-card__title">Sports Shoes</h3>
+                            <p class="garment-card__price">&#8377;249</p>
+                        </div>
+                    </article>
 
-                        <div class="swiper-slide">
-                            <article class="service-card garment-card">
-                                <div class="service-card__media garment-card__media">
-                                    <img src="assets/images/leather-shoes.jpg"
-                                        alt="Polished formal brown leather oxford shoes" width="1152" height="864"
-                                        loading="lazy" class="service-card__image">
-                                </div>
-                                <div class="service-card__body garment-card__body">
-                                    <h3 class="service-card__title garment-card__title">Leather Shoes</h3>
-                                    <p class="garment-card__price">&#8377;349</p>
-                                </div>
-                            </article>
+                    <article class="service-card garment-card">
+                        <div class="service-card__media garment-card__media">
+                            <img src="assets/images/leather-shoes.jpg"
+                                alt="Clean formal dark brown leather brogue oxford shoes" width="399" height="501"
+                                loading="lazy" class="service-card__image service-card__image--leather">
                         </div>
+                        <div class="service-card__body garment-card__body">
+                            <h3 class="service-card__title garment-card__title">Leather Shoes</h3>
+                            <p class="garment-card__price">&#8377;349</p>
+                        </div>
+                    </article>
 
-                        <div class="swiper-slide">
-                            <article class="service-card garment-card">
-                                <div class="service-card__media garment-card__media">
-                                    <img src="assets/images/sneakers.jpg"
-                                        alt="Clean modern white leather casual sneakers" width="1152" height="864"
-                                        loading="lazy" class="service-card__image">
-                                </div>
-                                <div class="service-card__body garment-card__body">
-                                    <h3 class="service-card__title garment-card__title">Sneakers Shoes</h3>
-                                    <p class="garment-card__price">&#8377;499</p>
-                                </div>
-                            </article>
+                    <article class="service-card garment-card">
+                        <div class="service-card__media garment-card__media">
+                            <img src="assets/images/sneakers.jpg"
+                                alt="Clean modern white leather casual sneakers" width="1152" height="864"
+                                loading="lazy" class="service-card__image">
                         </div>
-                    </div>
-
-                    <div class="shoe-cleaning__controls">
-                        <button type="button" class="shoe-cleaning__nav shoe-cleaning__nav--service-prev"
-                            aria-label="Previous shoe cleaning category">
-                            <span aria-hidden="true">&#8592;</span>
-                        </button>
-                        <div class="swiper-pagination shoe-cleaning__pagination shoe-cleaning__pagination--service">
+                        <div class="service-card__body garment-card__body">
+                            <h3 class="service-card__title garment-card__title">Sneakers Shoes</h3>
+                            <p class="garment-card__price">&#8377;499</p>
                         </div>
-                        <button type="button" class="shoe-cleaning__nav shoe-cleaning__nav--service-next"
-                            aria-label="Next shoe cleaning category">
-                            <span aria-hidden="true">&#8594;</span>
-                        </button>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -912,7 +889,7 @@
 
     <footer class="site-footer">
         <div class="container">
-            <div class="footer__top">
+            <div class="footer__grid">
                 <div class="footer__brand">
                     <a href="index.html" class="footer__logo">
                         <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
@@ -922,52 +899,23 @@
                         Making laundry care simple, convenient and reliable. We take care of your clothes so you can
                         focus on what matters.
                     </p>
-                    <div class="footer__social" aria-label="Social media links">
-                        <a href="https://www.instagram.com/laundrybluewaters/" class="footer__social-link"
-                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Instagram">
-                            <img src="assets/images/instagram-logo.jpg" alt="" width="24" height="24"
-                                class="footer__social-img">
-                        </a>
-                        <a href="https://www.facebook.com/61587400894620/?locale=hi_IN" class="footer__social-link"
-                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Facebook">
-                            <img src="assets/images/facebook-logo.png" alt="" width="24" height="24"
-                                class="footer__social-img">
-                        </a>
-                        <a href="#social-linkedin" class="footer__social-link" aria-label="LinkedIn (placeholder link)"
-                            title="Placeholder: Add LinkedIn URL">
-                            <img src="assets/images/linkedin-logo.png" alt="" width="24" height="24"
-                                class="footer__social-img">
-                        </a>
-                        <a href="#social-twitter" class="footer__social-link" aria-label="Twitter (placeholder link)"
-                            title="Placeholder: Add Twitter URL">
-                            <img src="assets/images/twitter-logo.png" alt="" width="24" height="20"
-                                class="footer__social-img">
-                        </a>
-                        <a href="https://www.youtube.com/@BluewatersLaundryAcademy" class="footer__social-link"
-                            target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on YouTube">
-                            <img src="assets/images/youtube-logo.png" alt="" width="24" height="24"
-                                class="footer__social-img">
-                        </a>
+                    <div class="footer__newsletter">
+                        <h2 class="footer__heading footer__newsletter-heading">Get the freshest news from us</h2>
+                        <form class="footer__newsletter-form" action="form-submit-code/submit.php" method="post"
+                            data-newsletter-form novalidate>
+                            <label for="newsletter-email" class="sr-only">Email address</label>
+                            <div class="footer__newsletter-controls">
+                                <input type="email" id="newsletter-email" name="subscribe_email"
+                                    class="footer__newsletter-input" placeholder="Your email address..."
+                                    autocomplete="email" aria-describedby="newsletter-feedback" required>
+                                <button type="submit" class="btn btn--primary footer__newsletter-btn">Subscribe</button>
+                            </div>
+                            <p id="newsletter-feedback" class="footer__newsletter-feedback" role="status"
+                                aria-live="polite"></p>
+                        </form>
                     </div>
                 </div>
 
-                <div class="footer__newsletter">
-                    <h2 class="footer__heading footer__newsletter-heading">Get the freshest news from us</h2>
-                    <form class="footer__newsletter-form" data-newsletter-form novalidate>
-                        <label for="newsletter-email" class="sr-only">Email address</label>
-                        <div class="footer__newsletter-controls">
-                            <input type="email" id="newsletter-email" name="email" class="footer__newsletter-input"
-                                placeholder="Your email address..." autocomplete="email"
-                                aria-describedby="newsletter-feedback" required>
-                            <button type="submit" class="btn btn--primary footer__newsletter-btn">Subscribe</button>
-                        </div>
-                        <p id="newsletter-feedback" class="footer__newsletter-feedback" role="status"
-                            aria-live="polite"></p>
-                    </form>
-                </div>
-            </div>
-
-            <div class="footer__grid">
                 <nav class="footer__column" aria-label="Quick links">
                     <h2 class="footer__heading">Quick Links</h2>
                     <ul class="footer__list">
@@ -975,43 +923,59 @@
                         <li><a href="about.html" class="footer__link">About Us</a></li>
                         <li><a href="service.html" class="footer__link">Services</a></li>
                         <li><a href="contact.html" class="footer__link">Contact Us</a></li>
-                        <li><a href="booking.html" class="footer__link">Book Pickup</a></li>
-                    </ul>
-                </nav>
-
-                <nav class="footer__column" aria-label="Our services">
-                    <h2 class="footer__heading">Our Services</h2>
-                    <ul class="footer__list">
-                        <li><a href="#laundry-by-kg" class="footer__link">Laundry by KG</a></li>
-                        <li><a href="#dry-cleaning" class="footer__link">Professional Dry Cleaning</a></li>
-                        <li><a href="#shoe-cleaning" class="footer__link">Shoe Cleaning</a></li>
-                        <li><a href="#other-services" class="footer__link">Carpet Cleaning</a></li>
-                        <li><a href="#other-services" class="footer__link">Bag Cleaning</a></li>
+                        <li><a href="booking.html" class="footer__link">Book a Pickup</a></li>
                     </ul>
                 </nav>
 
                 <div class="footer__column">
-                    <h2 class="footer__heading">Get in Touch</h2>
+                    <h2 class="footer__heading">Contact Information</h2>
                     <ul class="footer__contact-list">
                         <li class="footer__contact-item">
-                            <span class="footer__contact-label">Phone:</span>
+                            <span class="footer__contact-label">Address</span>
+                            <span class="footer__contact-value">Blue Waters Laundry, near VTP BelAir, Mahalunge, Pune,
+                                Maharashtra 411045</span>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Phone</span>
                             <a href="tel:+917770089993" class="footer__link footer__contact-value">+91 77700 89993</a>
                         </li>
                         <li class="footer__contact-item">
-                            <span class="footer__contact-label">Email:</span>
+                            <span class="footer__contact-label">Email</span>
                             <a href="mailto:knoxbluewater@gmail.com"
                                 class="footer__link footer__contact-value">knoxbluewater@gmail.com</a>
-                        </li>
-                        <li class="footer__contact-item">
-                            <span class="footer__contact-label">Address:</span>
-                            <span class="footer__contact-value">Blue Waters Laundry, near VTP BelAir, Mahalunge, Pune,
-                                Maharashtra 411045</span>
                         </li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer__bottom">
+                <div class="footer__social" aria-label="Social media links">
+                    <a href="https://www.instagram.com/laundrybluewaters/" class="footer__social-link" target="_blank"
+                        rel="noopener noreferrer" aria-label="Bluewaters on Instagram">
+                        <img src="assets/images/instagram-logo.jpg" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                    <a href="https://www.facebook.com/61587400894620/?locale=hi_IN" class="footer__social-link"
+                        target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Facebook">
+                        <img src="assets/images/facebook-logo.png" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                    <a href="#social-linkedin" class="footer__social-link" aria-label="LinkedIn (placeholder link)"
+                        title="Placeholder: Add LinkedIn URL">
+                        <img src="assets/images/linkedin-logo.png" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                    <a href="#social-twitter" class="footer__social-link" aria-label="Twitter (placeholder link)"
+                        title="Placeholder: Add Twitter URL">
+                        <img src="assets/images/twitter-logo.png" alt="" width="24" height="20"
+                            class="footer__social-img">
+                    </a>
+                    <a href="https://www.youtube.com/@BluewatersLaundryAcademy" class="footer__social-link"
+                        target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on YouTube">
+                        <img src="assets/images/youtube-logo.png" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                </div>
                 <p class="footer__copyright">&copy; 2026 Bluewaters. All rights reserved.</p>
             </div>
         </div>

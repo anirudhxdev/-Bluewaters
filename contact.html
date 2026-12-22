@@ -1,11 +1,369 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact Us | Bluewaters</title>
+    <meta name="description"
+        content="Get in touch with Bluewaters Laundry for garment care, pickup queries, and dry cleaning assistance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/images/bluewaters-favicon.png" type="image/png">
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
-    
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary navigation">
+            <a href="index.html" class="navbar__logo">
+                <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                    class="navbar__logo-img">
+            </a>
+
+            <button type="button" class="navbar__toggle" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-menu">
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+                <span class="navbar__toggle-bar" aria-hidden="true"></span>
+            </button>
+
+            <div class="navbar__menu" id="primary-menu">
+                <ul class="navbar__links">
+                    <li class="navbar__item">
+                        <a href="index.html" class="navbar__link">Home</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="about.html" class="navbar__link">About Us</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="service.html" class="navbar__link">Services</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="index.html#how-it-works" class="navbar__link">How It Works</a>
+                    </li>
+                    <li class="navbar__item">
+                        <a href="contact.html" class="navbar__link is-active" aria-current="page">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="navbar__actions">
+                    <a href="booking.html" class="btn btn--primary navbar__cta">Book Pickup</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero contact-hero" aria-labelledby="contact-hero-heading">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <p class="hero__eyebrow">Get in Touch</p>
+                    <h1 id="contact-hero-heading" class="hero__title contact-hero__title">We&rsquo;re Here to Help</h1>
+                    <p class="hero__description">
+                        Have a question about our laundry services or membership plans? Get in touch with our team.
+                        We&rsquo;d be happy to help.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#contact-form" class="btn btn--primary hero__btn">Contact Our Team</a>
+                        <a href="service.html" class="btn btn--secondary hero__btn">Explore Services</a>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <img src="assets/images/safe-wash.jpg"
+                        alt="Freshly cleaned and neatly folded pastel-blue and cream garments on a sunlit wooden counter"
+                        width="1152" height="864" class="hero__image contact-hero__image">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-info" class="contact-info" aria-labelledby="contact-info-heading">
+            <div class="container">
+                <h2 id="contact-info-heading" class="sr-only">Contact Information</h2>
+                <div class="contact-info__grid">
+                    <article class="feature-card contact-info__card">
+                        <div class="feature-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Call Us</h3>
+                        <p class="feature-card__description">Speak with our team by phone.</p>
+                        <a href="tel:+917770089993" class="contact-info__link">+91 77700 89993</a>
+                    </article>
+
+                    <article class="feature-card contact-info__card">
+                        <div class="feature-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                <polyline points="3 7 12 13 21 7"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Email Us</h3>
+                        <p class="feature-card__description">Send your questions to our email.</p>
+                        <a href="mailto:knoxbluewater@gmail.com"
+                            class="contact-info__link">knoxbluewater@gmail.com</a>
+                    </article>
+
+                    <article class="feature-card contact-info__card">
+                        <div class="feature-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Visit Us</h3>
+                        <p class="feature-card__description">Our Pune laundry location.</p>
+                        <address class="contact-info__address">
+                            Blue Waters Laundry, near VTP BelAir, Mahalunge, Pune, Maharashtra 411045
+                        </address>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-form" class="contact-form-section" aria-labelledby="contact-form-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="contact-form-heading" class="section-title">Send Us a Message</h2>
+                    <p class="section-subtitle">
+                        Have a question or need assistance? Fill out the form below and our team will get back to you.
+                    </p>
+                </header>
+
+                <div class="contact-form__wrapper">
+                    <form class="contact-form" action="form-submit-code/submit.php" method="post" data-contact-form
+                        novalidate>
+                        <input type="hidden" name="form_type" value="contact">
+                        <div class="contact-form__grid">
+                            <div class="contact-form__field">
+                                <label for="contact-name" class="contact-form__label">
+                                    Full Name <span class="contact-form__required" aria-hidden="true">*</span>
+                                </label>
+                                <input type="text" id="contact-name" name="full_name" class="contact-form__input"
+                                    placeholder="Enter your full name" autocomplete="name" required>
+                            </div>
+
+                            <div class="contact-form__field">
+                                <label for="contact-email" class="contact-form__label">
+                                    Email Address <span class="contact-form__required" aria-hidden="true">*</span>
+                                </label>
+                                <input type="email" id="contact-email" name="email" class="contact-form__input"
+                                    placeholder="Enter your email address" autocomplete="email" required>
+                            </div>
+
+                            <div class="contact-form__field">
+                                <label for="contact-phone" class="contact-form__label">
+                                    Phone Number <span class="contact-form__required" aria-hidden="true">*</span>
+                                </label>
+                                <input type="tel" id="contact-phone" name="phone" class="contact-form__input"
+                                    placeholder="Enter your phone number" autocomplete="tel" required>
+                            </div>
+
+                            <div class="contact-form__field">
+                                <label for="contact-subject" class="contact-form__label">
+                                    Subject <span class="contact-form__required" aria-hidden="true">*</span>
+                                </label>
+                                <input type="text" id="contact-subject" name="subject" class="contact-form__input"
+                                    placeholder="What is your message about?" required>
+                            </div>
+
+                            <div class="contact-form__field contact-form__field--full">
+                                <label for="contact-message" class="contact-form__label">
+                                    Message <span class="contact-form__required" aria-hidden="true">*</span>
+                                </label>
+                                <textarea id="contact-message" name="message" class="contact-form__textarea" rows="5"
+                                    placeholder="Write your message here..." required></textarea>
+                            </div>
+                        </div>
+
+                        <div id="contact-feedback" class="booking-form__feedback" role="status" aria-live="polite">
+                        </div>
+
+                        <div class="contact-form__actions">
+                            <button type="submit" class="btn btn--primary contact-form__submit">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="location" class="contact-location" aria-labelledby="location-heading">
+            <div class="container">
+                <div class="contact-location__grid">
+                    <div class="contact-location__content">
+                        <p class="hero__eyebrow">Our Location</p>
+                        <h2 id="location-heading" class="contact-location__title">Find Bluewaters</h2>
+                        <p class="contact-location__description">
+                            Looking for professional laundry care? Visit Blue Waters - Laundry &amp; Dry Cleaning |
+                            Laundry Training Academy.
+                        </p>
+
+                        <div class="contact-location__place">
+                            <div class="contact-location__pin" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <p class="contact-location__business-name">
+                                Blue Waters - Laundry &amp; Dry Cleaning | Laundry Training Academy
+                            </p>
+                        </div>
+
+                        <div class="contact-location__actions">
+                            <a href="https://www.google.com/maps/place/Blue+Waters+-+Laundry+%26+Dry+Cleaning+%7C+Laundry+Training+Academy/@18.5703824,73.7388498,278m/data=!3m1!1e3!4m6!3m5!1s0x3bc2bbde59c9289d:0xcb40014cb68c07f4!8m2!3d18.5698915!4d73.7397438!16s%2Fg%2F11xz9yzcxs?entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+                                class="btn btn--primary contact-location__btn" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>Open in Google Maps</span>
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                            <a href="https://www.google.com/maps/place/Blue+Waters+-+Laundry+%26+Dry+Cleaning+%7C+Laundry+Training+Academy/@18.5703824,73.7388498,278m/data=!3m1!1e3!4m6!3m5!1s0x3bc2bbde59c9289d:0xcb40014cb68c07f4!8m2!3d18.5698915!4d73.7397438!16s%2Fg%2F11xz9yzcxs?entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+                                class="btn btn--secondary contact-location__btn" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>Get Directions</span>
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-location__media">
+                        <div class="contact-location__map-frame">
+                            <iframe class="contact-location__map"
+                                src="https://maps.google.com/maps?q=18.5698915,73.7397438&amp;t=k&amp;z=18&amp;output=embed"
+                                title="Satellite map preview of Blue Waters - Laundry &amp; Dry Cleaning | Laundry Training Academy"
+                                loading="lazy" tabindex="-1" referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen></iframe>
+                            <a href="https://www.google.com/maps/place/Blue+Waters+-+Laundry+%26+Dry+Cleaning+%7C+Laundry+Training+Academy/@18.5703824,73.7388498,278m/data=!3m1!1e3!4m6!3m5!1s0x3bc2bbde59c9289d:0xcb40014cb68c07f4!8m2!3d18.5698915!4d73.7397438!16s%2Fg%2F11xz9yzcxs?entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+                                class="contact-location__map-pin" target="_blank" rel="noopener noreferrer"
+                                aria-label="Open Bluewaters location in Google Maps"
+                                title="Open Bluewaters location in Google Maps">
+                                <svg viewBox="0 0 38 48" width="46" height="58" aria-hidden="true">
+                                    <path
+                                        d="M19 2C9.61 2 2 9.61 2 19c0 12.63 17 27 17 27s17-14.37 17-27C36 9.61 28.39 2 19 2z"
+                                        fill="#EA4335" stroke="#FFFFFF" stroke-width="2.5"></path>
+                                    <circle cx="19" cy="18.5" r="6.5" fill="#B31412"></circle>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <img src="assets/images/mainlogo.png" alt="Bluewaters Laundry Home" width="164" height="48"
+                            class="footer__logo-img">
+                    </a>
+                    <p class="footer__description">
+                        Making laundry care simple, convenient and reliable. We take care of your clothes so you can
+                        focus on what matters.
+                    </p>
+                    <div class="footer__newsletter">
+                        <h2 class="footer__heading footer__newsletter-heading">Get the freshest news from us</h2>
+                        <form class="footer__newsletter-form" action="form-submit-code/submit.php" method="post"
+                            data-newsletter-form novalidate>
+                            <label for="newsletter-email" class="sr-only">Email address</label>
+                            <div class="footer__newsletter-controls">
+                                <input type="email" id="newsletter-email" name="subscribe_email"
+                                    class="footer__newsletter-input" placeholder="Your email address..."
+                                    autocomplete="email" aria-describedby="newsletter-feedback" required>
+                                <button type="submit" class="btn btn--primary footer__newsletter-btn">Subscribe</button>
+                            </div>
+                            <p id="newsletter-feedback" class="footer__newsletter-feedback" role="status"
+                                aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+
+                <nav class="footer__column" aria-label="Quick links">
+                    <h2 class="footer__heading">Quick Links</h2>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Home</a></li>
+                        <li><a href="about.html" class="footer__link">About Us</a></li>
+                        <li><a href="service.html" class="footer__link">Services</a></li>
+                        <li><a href="contact.html" class="footer__link">Contact Us</a></li>
+                        <li><a href="booking.html" class="footer__link">Book a Pickup</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__column">
+                    <h2 class="footer__heading">Contact Information</h2>
+                    <ul class="footer__contact-list">
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Address</span>
+                            <span class="footer__contact-value">Blue Waters Laundry, near VTP BelAir, Mahalunge, Pune,
+                                Maharashtra 411045</span>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Phone</span>
+                            <a href="tel:+917770089993" class="footer__link footer__contact-value">+91 77700 89993</a>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-label">Email</span>
+                            <a href="mailto:knoxbluewater@gmail.com"
+                                class="footer__link footer__contact-value">knoxbluewater@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <div class="footer__social" aria-label="Social media links">
+                    <a href="https://www.instagram.com/laundrybluewaters/" class="footer__social-link" target="_blank"
+                        rel="noopener noreferrer" aria-label="Bluewaters on Instagram">
+                        <img src="assets/images/instagram-logo.jpg" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                    <a href="https://www.facebook.com/61587400894620/?locale=hi_IN" class="footer__social-link"
+                        target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on Facebook">
+                        <img src="assets/images/facebook-logo.png" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                    <a href="#social-linkedin" class="footer__social-link" aria-label="LinkedIn (placeholder link)"
+                        title="Placeholder: Add LinkedIn URL">
+                        <img src="assets/images/linkedin-logo.png" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                    <a href="#social-twitter" class="footer__social-link" aria-label="Twitter (placeholder link)"
+                        title="Placeholder: Add Twitter URL">
+                        <img src="assets/images/twitter-logo.png" alt="" width="24" height="20"
+                            class="footer__social-img">
+                    </a>
+                    <a href="https://www.youtube.com/@BluewatersLaundryAcademy" class="footer__social-link"
+                        target="_blank" rel="noopener noreferrer" aria-label="Bluewaters on YouTube">
+                        <img src="assets/images/youtube-logo.png" alt="" width="24" height="24"
+                            class="footer__social-img">
+                    </a>
+                </div>
+                <p class="footer__copyright">&copy; 2026 Bluewaters. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
+
 </html>

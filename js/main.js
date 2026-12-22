@@ -167,17 +167,6 @@
             nextEl: ".dry-cleaning__nav--men-next",
         });
 
-        initCategorySwiper(".shoe-cleaning-carousel", {
-            mobileSlides: 1,
-            mobileSpace: 18,
-            desktopSlides: 4,
-            desktopSpace: 22,
-            loop: false,
-            paginationEl: ".shoe-cleaning__pagination--service",
-            prevEl: ".shoe-cleaning__nav--service-prev",
-            nextEl: ".shoe-cleaning__nav--service-next",
-        });
-
         initCategorySwiper(".other-services-carousel", {
             mobileSlides: 1,
             mobileSpace: 18,
@@ -387,7 +376,15 @@
         const normalizePath = (p) => (p.endsWith("/") ? `${p}index.html` : p);
         const samePage = normalizePath(targetUrl.pathname) === normalizePath(window.location.pathname);
 
-        if (samePage && !targetUrl.hash) {
+        if (samePage) {
+            if (targetUrl.hash) {
+                const target = document.querySelector(targetUrl.hash);
+                if (target) {
+                    event.preventDefault();
+                    target.scrollIntoView({ behavior });
+                }
+                return;
+            }
             event.preventDefault();
             window.scrollTo({ top: 0, behavior });
             return;
@@ -404,78 +401,185 @@
 })();
 
 /**
- * Bluewaters — Footer Newsletter Validation
+ * Bluewaters — Booking, Contact & Newsletter Async Form Submissions
  */
 (() => {
-    const newsletterForm = document.querySelector("[data-newsletter-form]");
-
-    if (!newsletterForm) {
-        return;
-    }
-
-    const emailInput = newsletterForm.querySelector("#newsletter-email");
-    const feedbackEl = newsletterForm.querySelector("#newsletter-feedback");
-
-    if (!emailInput || !feedbackEl) {
-        return;
-    }
-
     const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    const PIN_PATTERN = /^[0-9]{6}$/;
 
     /**
-     * Checks whether a trimmed string is a valid email address.
-     * @param {string} value
-     * @returns {boolean}
+     * Attaches validation and fetch submission to a PHP-backed form.
+     * @param {object} config
      */
-    function isValidEmail(value) {
-        return EMAIL_PATTERN.test(value) && !value.includes("..");
-    }
-
-    /**
-     * Updates feedback message styling and input aria-invalid state.
-     * @param {string} message
-     * @param {"error"|"success"|""} status
-     */
-    function setFeedback(message, status) {
-        feedbackEl.textContent = message;
-        feedbackEl.classList.toggle("is-error", status === "error");
-        feedbackEl.classList.toggle("is-success", status === "success");
-
-        if (status === "error") {
-            emailInput.setAttribute("aria-invalid", "true");
-        } else {
-            emailInput.removeAttribute("aria-invalid");
+    function initAsyncForm(config) {
+        const form = document.querySelector(config.formSelector);
+        if (!form) {
+            return;
         }
-    }
 
-    emailInput.addEventListener("input", () => {
-        if (emailInput.getAttribute("aria-invalid") === "true") {
+        const feedbackEl = form.querySelector(config.feedbackSelector);
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const defaultSubmitLabel = submitBtn ? submitBtn.textContent.trim() : config.defaultSubmitLabel;
+        const requiredControls = Array.from(form.querySelectorAll("[required]"));
+
+        function setFeedback(message, status) {
+            if (!feedbackEl) {
+                return;
+            }
+            feedbackEl.textContent = message;
+            feedbackEl.classList.toggle("is-error", status === "error");
+            feedbackEl.classList.toggle("is-success", status === "success");
+        }
+
+        function validateForm() {
+            let firstInvalid = null;
+
+            requiredControls.forEach((control) => {
+                const value = control.value.trim();
+                let valid = value.length > 0;
+
+                if (valid && control.type === "email") {
+                    valid = EMAIL_PATTERN.test(value) && !value.includes("..");
+                } else if (valid && control.name === "pin_code") {
+                    valid = PIN_PATTERN.test(value);
+                } else if (valid && control.type === "tel") {
+                    const digits = value.replace(/\D/g, "");
+                    valid = digits.length >= 7 && digits.length <= 15;
+                }
+
+                if (!valid) {
+                    control.setAttribute("aria-invalid", "true");
+                    if (!firstInvalid) {
+                        firstInvalid = control;
+                    }
+                } else {
+                    control.removeAttribute("aria-invalid");
+                }
+            });
+
+            return firstInvalid;
+        }
+
+        requiredControls.forEach((control) => {
+            const clearInvalid = () => {
+                if (control.getAttribute("aria-invalid") === "true") {
+                    control.removeAttribute("aria-invalid");
+                    if (config.clearFeedbackOnInput) {
+                        setFeedback("", "");
+                    }
+                }
+            };
+            control.addEventListener("input", clearInvalid);
+            control.addEventListener("change", clearInvalid);
+        });
+
+        form.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            const firstInvalid = validateForm();
+            if (firstInvalid) {
+                const hasValue = Boolean(firstInvalid.value.trim());
+                let errorMessage = config.missingFieldsMessage;
+                if (firstInvalid.type === "email") {
+                    errorMessage = hasValue
+                        ? (config.invalidEmailMessage || "Please enter a valid email address.")
+                        : (config.missingEmailMessage || config.missingFieldsMessage);
+                } else if (firstInvalid.name === "pin_code" && hasValue) {
+                    errorMessage = "Please enter a valid 6-digit PIN code.";
+                } else if (firstInvalid.type === "tel" && hasValue) {
+                    errorMessage = config.invalidTelMessage;
+                }
+                setFeedback(errorMessage, "error");
+                firstInvalid.focus();
+                return;
+            }
+
+            const endpoint = form.getAttribute("action") || "form-submit-code/submit.php";
+            const formData = new FormData(form);
+
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = config.loadingLabel;
+            }
             setFeedback("", "");
-        }
-    });
 
-    newsletterForm.addEventListener("submit", (event) => {
-        event.preventDefault();
+            try {
+                const response = await fetch(endpoint, {
+                    method: "POST",
+                    body: formData,
+                    headers: {
+                        Accept: "application/json",
+                    },
+                });
 
-        const email = emailInput.value.trim();
+                const rawText = await response.text();
+                let result = null;
+                try {
+                    result = JSON.parse(rawText);
+                } catch {
+                    result = null;
+                }
 
-        if (!email) {
-            setFeedback("Please enter your email address.", "error");
-            emailInput.focus();
-            return;
-        }
+                if (!response.ok || !result || typeof result.status !== "string") {
+                    throw new Error("Invalid server response");
+                }
 
-        if (!isValidEmail(email)) {
-            setFeedback("Please enter a valid email address (for example, name@example.com).", "error");
-            emailInput.focus();
-            return;
-        }
+                if (result.status === "success") {
+                    setFeedback(result.message || config.defaultSuccessMessage, "success");
+                    form.reset();
+                    requiredControls.forEach((control) => control.removeAttribute("aria-invalid"));
+                } else {
+                    setFeedback(
+                        result.message || "Something went wrong while submitting your request. Please try again.",
+                        "error"
+                    );
+                }
+            } catch {
+                setFeedback(config.serverUnavailableMessage, "error");
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = defaultSubmitLabel;
+                }
+            }
+        });
+    }
 
-        // Future integration point: send `email` to your newsletter backend / API here.
-        setFeedback(
-            `Thanks! "${email}" passed validation. Newsletter signup is not connected to a mailing service yet.`,
-            "success"
-        );
-        newsletterForm.reset();
-    });
+    [
+        {
+            formSelector: "[data-newsletter-form]",
+            feedbackSelector: "#newsletter-feedback",
+            defaultSubmitLabel: "Subscribe",
+            loadingLabel: "Subscribing...",
+            missingFieldsMessage: "Please enter your email address.",
+            missingEmailMessage: "Please enter your email address.",
+            invalidEmailMessage: "Please enter a valid email address (for example, name@example.com).",
+            clearFeedbackOnInput: true,
+            defaultSuccessMessage: "You have successfully subscribed!",
+            serverUnavailableMessage:
+                "Unable to subscribe right now. Please make sure the site is hosted on a PHP server and try again.",
+        },
+        {
+            formSelector: "[data-booking-form]",
+            feedbackSelector: "#booking-feedback",
+            defaultSubmitLabel: "Submit Pickup Request",
+            loadingLabel: "Submitting Request...",
+            missingFieldsMessage: "Please fill in all required pickup details before submitting.",
+            invalidTelMessage: "Please enter a valid mobile number.",
+            defaultSuccessMessage: "Your pickup request has been submitted! Our team will contact you shortly.",
+            serverUnavailableMessage:
+                "Unable to reach the booking server right now. Please make sure the site is hosted on a PHP server and try again.",
+        },
+        {
+            formSelector: "[data-contact-form]",
+            feedbackSelector: "#contact-feedback",
+            defaultSubmitLabel: "Send Message",
+            loadingLabel: "Sending Message...",
+            missingFieldsMessage: "Please fill in all required fields before submitting.",
+            invalidTelMessage: "Please enter a valid phone number.",
+            defaultSuccessMessage: "Your message has been sent! Our team will get back to you shortly.",
+            serverUnavailableMessage:
+                "Unable to reach the contact server right now. Please make sure the site is hosted on a PHP server and try again.",
+        },
+    ].forEach(initAsyncForm);
 })();
